@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../实验四1-修改/实验四1-修改.vcxproj" Id="aee5941b-f1c2-4412-9e3e-ae68da2ad2df" />
+  <Project Path="../实验四10-常引用/实验四10-常引用.vcxproj" Id="799aa6b0-2002-40a9-85b2-c424afac6daf" />
+  <Project Path="../实验四10/实验四10.vcxproj" Id="3ac5c8af-5047-4f26-bea8-77177a5789bf" />
+  <Project Path="../实验四2/实验四2.vcxproj" Id="53caf6f7-e68e-44f4-a23a-6d24b8396692" />
+  <Project Path="../实验四3-深复制/实验四3-深复制.vcxproj" Id="4a3216ba-c4e8-4276-94fc-926c1113743f" />
+  <Project Path="../实验四3/实验四3.vcxproj" Id="0e243d45-7fc0-4ff3-8d3f-4e7d199a689d" />
+  <Project Path="../实验四4/实验四4.vcxproj" Id="647231d6-7e94-4bbb-ab4a-23d14cda93e3" />
+  <Project Path="../实验四5/实验四5.vcxproj" Id="c07a8f6e-0a1d-4d0c-89ad-58b8aa38f1fa" />
+  <Project Path="../实验四6/实验四6.vcxproj" Id="b40d8375-75f3-483e-964c-0d223f8dd82a" />
+  <Project Path="../实验四7/实验四7.vcxproj" Id="8bfb220e-4b3f-449b-bb7b-dfb5d3dcaafd" />
+  <Project Path="../实验四8/实验四8.vcxproj" Id="9d8f2192-5f77-46c7-9070-4aaa8ce2eb9c" />
+  <Project Path="../实验四9/实验四9.vcxproj" Id="1913bcea-d15a-478c-858f-c345340abd86" />
+  <Project Path="实验四1.vcxproj" Id="0e62cb9e-45bf-41a7-8f60-d026a0697aeb" />
+</Solution>

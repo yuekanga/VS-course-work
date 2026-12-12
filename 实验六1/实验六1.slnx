@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../实验六2/实验六2.vcxproj" Id="df89d52b-553f-4f03-bdd7-a1550bf7855b" />
+  <Project Path="../实验六3/实验六3.vcxproj" Id="1c42eb7e-e6a8-4672-9041-14f2cbf7032a" />
+  <Project Path="../实验六4/实验六4.vcxproj" Id="c90087a7-d302-4500-9786-78ed4f5d5f56" />
+  <Project Path="../实验六5/实验六5.vcxproj" Id="5b234c97-45bb-424d-a51d-bd5eb173495c" />
+  <Project Path="实验六1.vcxproj" Id="b350af1a-c245-4539-a151-28a68aa7c360" />
+</Solution>
