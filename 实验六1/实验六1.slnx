@@ -7,5 +7,9 @@
   <Project Path="../实验六3/实验六3.vcxproj" Id="1c42eb7e-e6a8-4672-9041-14f2cbf7032a" />
   <Project Path="../实验六4/实验六4.vcxproj" Id="c90087a7-d302-4500-9786-78ed4f5d5f56" />
   <Project Path="../实验六5/实验六5.vcxproj" Id="5b234c97-45bb-424d-a51d-bd5eb173495c" />
+  <Project Path="../实验六6/实验六6.vcxproj" Id="f57d5171-d26a-4b69-90bf-51cfac401208" />
+  <Project Path="../实验六7-普通多继承/实验六7-普通多继承.vcxproj" Id="2a3ad981-6f83-48bf-b436-5f9bc2e4b403" />
+  <Project Path="../实验六7/实验六7.vcxproj" Id="bdac1a6d-824a-4510-a49a-e0767b7c4e3d" />
+  <Project Path="../实验六8/实验六8.vcxproj" Id="15c80196-6573-4583-a762-d2fd254a2dc2" />
   <Project Path="实验六1.vcxproj" Id="b350af1a-c245-4539-a151-28a68aa7c360" />
 </Solution>
