@@ -3,6 +3,10 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="../实验七2-修改后/实验七2-修改后.vcxproj" Id="a0ba9a37-f122-47c2-8dca-07c3135f050d" />
   <Project Path="../实验七2/实验七2.vcxproj" Id="4461d7dd-9876-4d7e-be6d-5315e533c340" />
+  <Project Path="../实验七3/实验七3.vcxproj" Id="f60745c3-2d2a-4f93-80d2-2b687815d215" />
+  <Project Path="../实验七4-阶段二/实验七4-阶段二.vcxproj" Id="4c36e41a-ba80-47d2-943e-d1647e881baf" />
+  <Project Path="../实验七4/实验七4.vcxproj" Id="c433efde-9acc-4854-958d-86c3407fa9f0" />
   <Project Path="实验七1.vcxproj" Id="968b87f6-2b01-4ad4-b4e1-4c0603d74e57" />
 </Solution>
